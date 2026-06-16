@@ -1,0 +1,8 @@
+{
+  "name": " 2 logiciel d\u0027enregistrement d\u0027articles",
+  "description": "Un logiciel de caisse enregistreuse moderne pour enregistrer les articles, calculer les totaux, gérer l\u0027espèce reçue, calculer le rendu de monnaie, avec une calculatrice intégrée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
